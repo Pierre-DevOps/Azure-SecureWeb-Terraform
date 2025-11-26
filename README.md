@@ -4,7 +4,7 @@ Déploiement automatisé d'une infrastructure web sécurisée sur Azure avec Ter
 
 Auteur : Pierre
 Formation : Bachelor DevOps - Administrateur système DevOps (RNCP36061)
-Date : Novembre 2024
+Date : Novembre 2025
 Description
 
 Ce projet démontre les compétences suivantes :
